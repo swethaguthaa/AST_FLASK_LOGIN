@@ -1,0 +1,13 @@
+train: ../dataset/train/images
+val: ../dataset/valid/images
+test: ../dataset/test/images
+
+nc: 1
+names: ['Bacterial-Diameter']
+
+roboflow:
+  workspace: swakshwar-ghosh-fjvq8
+  project: ast-image
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/swakshwar-ghosh-fjvq8/ast-image/dataset/2
